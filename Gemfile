@@ -14,5 +14,5 @@ gem "rubocop", "~> 1.88"
 gem "yard", "~> 0.9"
 
 group :test do
-  gem "webmock", "~> 3.26"
+  gem "webmock", "~> 4.2"
 end
